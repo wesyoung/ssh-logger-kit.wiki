@@ -13,5 +13,5 @@ $ docker logs -f ssh_logger_kit
 # Working with [csirtg-smrt](https://github.com/csirtgadgets/csirtg-smrt-py)
 ```
 $ pip install csirtg-smrt
-$ CSIRTG_TOKEN=$CSIRTG_TOKEN csirtg-cef --docker -f ssh_logger_kit --client csirtg
+$ CSIRTG_TOKEN=<TOKEN> csirtg-cef --docker -f ssh_logger_kit --client csirtg
 ```
